@@ -137,10 +137,6 @@ The interface integrates naturally with Pinterest without unnecessarily changing
 
 ## ⚠️ Important Notes
 
-- Available download formats depend on the selected Pinterest content.
-- Automatic saving requires access to the device photo library.
-- Some advertisements may change between Pinterest versions.
-- Pinterest updates may require a newer PintWolf release.
 - Always install the latest version for the best compatibility.
 - PintWolf is independently developed and is not affiliated with, endorsed by, or sponsored by Pinterest.
 
