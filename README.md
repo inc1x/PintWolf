@@ -12,9 +12,6 @@
   <strong>Instant Saving</strong>
 </p>
 
-<br>
-<br><br>
-
 > Download the latest PintWolf package from the **Releases** page.
 
 </div>
