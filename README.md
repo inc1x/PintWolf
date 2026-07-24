@@ -14,7 +14,7 @@
 
 <br>
 
-<a href="https://github.com/viruse1x/PintWolf/releases/latest">
+<a href="[https://github.com/viruse1x/PintWolf/releases/latest](https://github.com/inc1x/PintWolf/releases)">
   <img src="https://img.shields.io/badge/Download-Latest_Release-2ea44f?style=for-the-badge&logo=github" alt="Download PintWolf">
 </a>
 
